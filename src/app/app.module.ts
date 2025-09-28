@@ -3,13 +3,23 @@ import { BrowserModule } from '@angular/platform-browser';
 
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
+import { SearchBarComponent } from './search-bar/search-bar.component';
+import { UserDetailsComponent } from './user-details/user-details.component';
+import { UserPostsComponent } from './user-posts/user-posts.component';
+import { MainPageComponent } from './main-page/main-page.component';
+import { HttpClientModule } from '@angular/common/http';  
 
 @NgModule({
   declarations: [
-    AppComponent
+    AppComponent,
+    SearchBarComponent,
+    UserDetailsComponent,
+    UserPostsComponent,
+    MainPageComponent
   ],
   imports: [
     BrowserModule,
+    HttpClientModule,
     AppRoutingModule
   ],
   providers: [],

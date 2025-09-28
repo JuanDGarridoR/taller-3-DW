@@ -1,0 +1,26 @@
+.input-group {
+  max-width: 650px; 
+  margin: 0 auto;
+}
+
+input.form-control {
+  flex: 1;
+  min-width: 0;
+  padding: 0.8rem 1rem;
+  font-size: 1rem;
+}
+
+button {
+  min-width: 120px;
+  background: linear-gradient(90deg, #6366f1, #8b5cf6);
+  border: none;
+  color: white;
+  font-weight: 600;
+  border-radius: 0 0.5rem 0.5rem 0;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(90deg, #8b5cf6, #6366f1);
+}

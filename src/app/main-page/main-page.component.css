@@ -1,0 +1,13 @@
+.container {
+  max-width: 600px; /* 👈 ancho fijo tipo feed */
+  margin: 0 auto;   /* centra horizontalmente */
+  padding: 2rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* centra los hijos */
+}
+
+.alert {
+  border-radius: 1rem;
+  font-weight: 500;
+}

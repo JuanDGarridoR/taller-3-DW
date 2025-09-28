@@ -1,0 +1,10 @@
+<div class="container mt-4">
+  <app-search-bar (onSearch)="searchUser($event)"></app-search-bar>
+
+  <div *ngIf="errorMessage" class="alert alert-danger mt-3">
+    {{ errorMessage }}
+  </div>
+
+  <app-user-details *ngIf="user" [user]="user"></app-user-details>
+  <app-user-posts *ngIf="posts.length" [posts]="posts"></app-user-posts>
+</div>

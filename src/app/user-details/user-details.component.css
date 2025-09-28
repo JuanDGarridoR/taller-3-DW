@@ -1,0 +1,32 @@
+.card {
+  background: white;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  margin-bottom: 1.5rem;
+}
+
+.card img {
+  border-radius: 50%;
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 0;
+}
+
+.card h4 {
+  margin: 0;
+  font-weight: 600;
+}
+
+.card p {
+  margin: 0.2rem 0;
+  color: #6b7280;
+  font-size: 0.9rem;
+}
